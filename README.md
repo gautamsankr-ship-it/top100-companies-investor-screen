@@ -74,5 +74,5 @@ The S&P Global file has no free API, so replace `data/SPGlobal_Report.csv` with 
 
 ## Author
 
-Shankar Gautam · https://www.linkedin.com/in/shankar-gautam-39b270170
+**Shankar Gautam** · [LinkedIn](https://www.linkedin.com/in/shankar-gautam-39b270170/)
 
