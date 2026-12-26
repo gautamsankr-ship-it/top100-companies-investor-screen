@@ -1,0 +1,19 @@
+# licensed / third-party data: keep local, do not publish
+data/
+SPGlobal_Report.csv
+yahoo_price_history.csv
+
+# earlier coursework files and exports
+3630350_BD2.ipynb
+*.pdf
+_*.html
+_*.py
+Untitled*.ipynb
+maps/
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.virtual_documents/
+.venv/
+.env
